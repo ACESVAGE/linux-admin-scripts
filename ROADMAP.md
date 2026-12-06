@@ -15,8 +15,8 @@
 | 3 | `network_management.sh` | `admin/network/` | ip, ifconfig, ping, traceroute, netstat, ss, curl | ✅ Done |
 | 4 | `backup_restore.sh` | `admin/backup/` | tar, rsync, cron scheduling, incremental backups | ✅ Done |
 | 5 | `system_monitor.sh` | `admin/monitoring/` | top, htop, vmstat, iostat, uptime, free, alerts | ✅ Done |
-| 6 | `log_manager.sh` | `admin/monitoring/` | journalctl, logrotate, grep patterns, log archiving | ⏳ Next |
-| 7 | `service_manager.sh` | `admin/monitoring/` | systemctl, service health checks, auto-restart | â¬œ |
+| 6 | `log_manager.sh` | `admin/monitoring/` | journalctl, logrotate, grep patterns, log archiving | ✅ Done |
+| 7 | `service_manager.sh` | `admin/monitoring/` | systemctl, service health checks, auto-restart | ⏳ Next |
 | 8 | `firewall_manager.sh` | `admin/network/` | ufw, iptables rules, port allow/deny, status report | â¬œ |
 
 ---
@@ -94,4 +94,4 @@ Each session we will:
 
 ---
 
-*Last updated: 2026-10-24 â€¢ Roadmap version 1.0*
+*Last updated: 2026-12-06 â€¢ Roadmap version 1.0*
